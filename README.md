@@ -5,8 +5,7 @@ Bu rehber, oyun dosyalarını `.bar` arşivinden çıkartma, `.xmb` dosyaların�
 ---
 
 ## 1. Gerekli Araçlar
-**[Resource Manager](https://github.com/eBaeza/Resource-Manager)**
-*(Çalışması için sistemde .NET Desktop Runtime kurulu olmalıdır.)*
+**[Resource Manager](https://github.com/eBaeza/Resource-Manager)** >>>>> *[Çalışması için sistemde .NET Desktop Runtime kurulu olmalıdır.](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)*
 
 ---
 
