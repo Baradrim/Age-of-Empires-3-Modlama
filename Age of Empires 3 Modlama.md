@@ -53,6 +53,18 @@ MODADI/
   * `mergeMode="modify"` yalnızca hedeflenen alt etiketi günceller, birimin geri kalan tüm özelliklerini korur.
 * **Kodlama:** Dosya `UTF-16` olarak kaydedilmelidir.
 
+### Örnek: Mod.json Dosyası içeriği (`mod.json`)
+```json
+{
+  "Title": "Baradrim Gatherer Limit x2",
+  "Description": "Binalardaki toplayıcı limitlerini 10'dan 20'ye çıkartır",
+  "Category": "Data",
+  "Version": "1.0.0",
+  "Author": "Baradrim",
+  "TargetVersion": "Definitive Edition"
+}
+```
+
 ### Örnek: Toplayıcı Sınırını İkiye Katlama (`protomods.xml`)
 ```xml
 <?xml version="1.0" encoding="UTF-16"?>
